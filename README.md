@@ -25,16 +25,16 @@ Commit message:
 ## Iteration 2
 
 What changed:
--
+-The method now tracks the largest value instead of adding everything up.
 
 What improved:
--
+- testBasicArray, testNegativeNumbers, and testSingleValue now pass.
 
 What still failed and why:
--
+-testEmptyArray fails because the code reads values[0] right away, which crashes when the array is empty.
 
 Commit message:
--
+-Iteration 2: largest value implementation
 
 ---
 
